@@ -12,5 +12,4 @@ Prove we can get something resembling a game running.
 
 # Non-functional Requirements
 ## Mod Support
-* Rendering and game logic should be as decoupled as possible.
-* Visual components should be loaded from files that could be swapped by modders.
+* UI, models, textures, and shaders should be swappable for modding.
