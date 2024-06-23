@@ -1,4 +1,4 @@
-Welcome to the hovertank-game wiki!
+Welcome to the hovertank-game wiki! Note that hovertank-game is certainly not the final name.
 
 This game is a spiritual successor to [Wulfram 2](https://www.giantbomb.com/wulfram-ii/3030-1762/). It is an open source project because we need more awesome open source games. 
 
