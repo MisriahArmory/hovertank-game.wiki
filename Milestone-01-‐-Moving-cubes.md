@@ -1,3 +1,6 @@
+# Purpose
+Prove we can get something resembling a game running.
+
 # Non-Gameplay Requirements
 * On launch, players should see a window with a splash screen with a play button.
 * On clicking the play button, players should enter the game mode.
