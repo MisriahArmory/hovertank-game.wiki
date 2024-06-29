@@ -1,10 +1,11 @@
 # Purpose
-Set up the player perspective and asset support
+Set up the player perspective
 
 # Non-Gameplay Requirements
 None
 
 # Gameplay Requirements
+## Player View and Movement
 * The player's point-of-view should be from one of the cubes on the field.
 * When the player moves with `w`, `a`, `s`, and `d`, they player cube should move.
 * When the player moves their mouse horizontally, their cube, and therefore their camera, should turn.
