@@ -8,7 +8,7 @@ Prove we can get something resembling a game running.
 
 # Gameplay Requirements
 * On entering the game mode, players should be able to see one or more cubes.
-* In game mode, players should be able to move a cube with `w`, `a`, `s`, `d`, according to traditional gameplay controls.
+* In game mode, players should be able to move a cube with `w`, `a`, `s`, `d`, according to traditional gameplay controls. We shouldn't worry about making this nice, as we will replace this with force vector-based movement later.
 
 # Non-functional Requirements
 ## Mod Support
